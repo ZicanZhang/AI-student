@@ -1,0 +1,12 @@
+{
+  "name": "course-intelligence-officer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Blackboard intelligence dashboard for announcements, assignments, materials, and submission status.",
+  "scripts": {
+    "start": "node app/server.js",
+    "scan": "node app/server.js --scan",
+    "smoke": "node scripts/smoke-check.js",
+    "export-sample": "node scripts/export-sanitized-sample.js"
+  }
+}
